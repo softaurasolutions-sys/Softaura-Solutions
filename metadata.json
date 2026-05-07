@@ -1,0 +1,6 @@
+{
+  "name": "RepuScan UK",
+  "description": "Identify UK small businesses with recent negative Google Maps reviews to offer reputation management support.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["Google Maps", "Reviews Analysis"]
+}
